@@ -1,0 +1,40 @@
+name: vtt-dnd-docker
+
+services:
+  backend:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    command: ["node", "watch.js"]
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./server/server.js:/app/server.js:ro
+      - ./server/watch.js:/app/watch.js:ro
+      - ./server/data:/app/data
+    environment:
+      JWT_SECRET: ${JWT_SECRET:-change-me}
+      MAP_STORAGE: ${MAP_STORAGE:-local}
+      R2_ACCOUNT_ID: ${R2_ACCOUNT_ID:-}
+      R2_BUCKET: ${R2_BUCKET:-}
+      R2_ACCESS_KEY_ID: ${R2_ACCESS_KEY_ID:-}
+      R2_SECRET_ACCESS_KEY: ${R2_SECRET_ACCESS_KEY:-}
+      R2_PUBLIC_URL: ${R2_PUBLIC_URL:-}
+
+  frontend:
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+      target: build
+    command: ["npm", "run", "dev", "--", "--host", "0.0.0.0"]
+    ports:
+      - "8080:5173"
+    volumes:
+      - ./client/src:/app/src:ro
+      - ./client/index.html:/app/index.html:ro
+      - ./client/vite.config.ts:/app/vite.config.ts:ro
+      - ./client/tsconfig.json:/app/tsconfig.json:ro
+    environment:
+      VITE_PROXY_TARGET: http://backend:3000
+    depends_on:
+      - backend

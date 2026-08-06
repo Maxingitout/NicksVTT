@@ -1,0 +1,15 @@
+{
+  "name": "dnd-vtt-server",
+  "version": "0.1.0",
+  "description": "Self-hosted virtual tabletop backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.0.0",
+    "pdf-lib": "^1.17.1",
+    "sharp": "^0.34.0"
+  }
+}

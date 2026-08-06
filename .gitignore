@@ -1,0 +1,8 @@
+.env
+client/node_modules/
+client/dist/
+server/node_modules/
+server/data/
+.cloudflared.pid
+logs/
+cloudflared-config.yml

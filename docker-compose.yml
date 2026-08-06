@@ -1,0 +1,35 @@
+
+## Note: The `version` field is now ignored by modern Docker Compose and may
+## trigger a deprecation warning.  It has been removed to avoid confusion.
+
+services:
+  # Backend service running the Node.js server
+  backend:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    # Map the container's port 3000 to the host
+    ports:
+      - "3000:3000"
+    # Persist the data directory on the host machine
+    volumes:
+      - ./server/data:/app/data
+    environment:
+      JWT_SECRET: ${JWT_SECRET:-change-me}
+      MAP_STORAGE: ${MAP_STORAGE:-local}
+      R2_ACCOUNT_ID: ${R2_ACCOUNT_ID:-}
+      R2_BUCKET: ${R2_BUCKET:-}
+      R2_ACCESS_KEY_ID: ${R2_ACCESS_KEY_ID:-}
+      R2_SECRET_ACCESS_KEY: ${R2_SECRET_ACCESS_KEY:-}
+      R2_PUBLIC_URL: ${R2_PUBLIC_URL:-}
+
+  # Frontend service running the compiled React app behind Nginx
+  frontend:
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+    # Map the container's port 80 to the host for web access
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
