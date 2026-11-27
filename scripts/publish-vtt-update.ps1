@@ -79,7 +79,7 @@ try {
   Copy-Source $source $webSource
   $trackedDesktop = Join-Path $repo 'desktop'
   foreach ($folder in @('src','electron','scripts','build')) { Copy-Source (Join-Path $desktop $folder) (Join-Path $trackedDesktop $folder) }
-  foreach ($file in @('package.json','package-lock.json','index.html','tsconfig.json','vite.config.ts','README.md','Dockerfile','nginx.conf','Release-VTT-Update.bat','.gitignore','.dockerignore')) {
+  foreach ($file in @('package.json','package-lock.json','index.html','tsconfig.json','vite.config.ts','README.md','Dockerfile','nginx.conf','.gitignore','.dockerignore')) {
     $from = Join-Path $desktop $file
     if (Test-Path $from) { Copy-Item -LiteralPath $from -Destination (Join-Path $trackedDesktop $file) -Force }
   }

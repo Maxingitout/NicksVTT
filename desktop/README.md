@@ -44,7 +44,7 @@ For the normal end-of-segment release, use the automated workflow:
 npm run release:r2
 ```
 
-Alternatively, double-click `Release-VTT-Update.bat` in the project folder. It asks for confirmation, shows build stages and live upload progress, and leaves the window open with a clear success or failure result.
+To publish an update, double-click `Publish-VTT-Update.bat` in the parent `VTT-DnD-Docker` folder. It asks for confirmation, shows build stages and live upload progress, and leaves the window open with a clear success or failure result.
 
 This increments the patch version, builds the NSIS release, uploads and verifies the installer and blockmap, then publishes `latest.yml` last. Use `npm run release:r2 -- minor`, `-- major`, or `-- 1.2.3` when a different version change is required. It reads R2 credentials directly from `D:\Projects\VTT-DnD-Docker\.env`; credentials are not copied into this project or packaged application. The VTT launcher and Docker do not need to be running.
 

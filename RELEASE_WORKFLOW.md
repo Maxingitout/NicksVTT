@@ -1,6 +1,6 @@
 # Releasing Nick's VTT
 
-Double-click `Publish-VTT-Update.bat` here, or `Release-VTT-Update.bat` in the adjacent `VTT App` folder. Choose check-only, patch, minor, major, a specific version, or retry of a built installer.
+Double-click `Publish-VTT-Update.bat` in this Git repository. This is the only release batch launcher. Choose check-only, patch, minor, major, a specific version, or retry of a built installer.
 
 The publisher checks GitHub `main`, the public app and update feed, runs backend tests and client checks, builds the Windows installer, copies desktop source into this repository, commits and pushes selected source files, then uploads the installer and update manifest to R2. It asks for `RELEASE` immediately before the push and publication. The check-only option makes no source changes; the retry option republishes the already built release.
 

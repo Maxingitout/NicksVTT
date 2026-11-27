@@ -9,9 +9,9 @@ echo ============================================================
 echo                 Nick's VTT guided release
 echo ============================================================
 echo  1. Check Git, live server, and update feed only
-echo  2. Publish patch update  (0.6.0 to 0.6.1)
-echo  3. Publish minor update  (0.6.0 to 0.7.0)
-echo  4. Publish major update  (0.6.0 to 1.0.0)
+echo  2. Publish next patch update
+echo  3. Publish next minor update
+echo  4. Publish next major update
 echo  5. Publish a version number I choose
 echo  6. Retry publishing the already built installer
 echo  7. Exit
@@ -26,7 +26,7 @@ if "%selection%"=="4" set "mode=major"
 if "%selection%"=="5" set "mode=custom"
 if "%selection%"=="6" set "mode=retry"
 set "requestedVersion="
-if "%selection%"=="5" set /P "requestedVersion=Enter version (for example 0.6.1): "
+if "%selection%"=="5" set /P "requestedVersion=Enter version (for example 0.6.2): "
 set "VTT_REQUESTED_VERSION=%requestedVersion%"
 echo.
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0scripts\publish-vtt-update.ps1" -Mode "%mode%"
