@@ -1,14 +1,13 @@
 # Use an official Node.js runtime as a parent image
-FROM node:18-alpine
+FROM node:22-alpine
 
 # Create and set the working directory inside the container
 WORKDIR /app
 
 # Copy the server's package configuration (if any) and install dependencies
-# The server currently has no production dependencies, but this
-# ensures that future additions are installed automatically.
+# Install the production dependencies required by server.js.
 COPY package.json ./
-RUN npm install --production || true
+RUN npm install --omit=dev
 
 # Copy the remainder of the server source code into the container
 COPY . ./

@@ -22,6 +22,8 @@ services:
       R2_ACCESS_KEY_ID: ${R2_ACCESS_KEY_ID:-}
       R2_SECRET_ACCESS_KEY: ${R2_SECRET_ACCESS_KEY:-}
       R2_PUBLIC_URL: ${R2_PUBLIC_URL:-}
+      R2_BACKUP_ENCRYPTION_KEY: ${R2_BACKUP_ENCRYPTION_KEY:-}
+      ALLOW_EMPTY_DB_INIT: ${ALLOW_EMPTY_DB_INIT:-false}
 
   # Frontend service running the compiled React app behind Nginx
   frontend:

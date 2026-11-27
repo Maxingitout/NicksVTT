@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { User } from '../App';
+import BucketManager from './BucketManager';
 
 interface Props {
   user: User;
@@ -33,6 +34,15 @@ interface MapUploadState {
   percent: number;
   message: string;
 }
+interface ManagedUser {
+  id: number;
+  username: string;
+  role: string;
+  created_at: number | null;
+  last_login_at: number | null;
+  online: boolean;
+  data: { characters: number; token_profiles: number; tokens: number; roll_logs: number; campaigns: number };
+}
 
 const getImageDimensions = (dataUrl: string): Promise<{ width: number; height: number }> =>
   new Promise((resolve, reject) => {
@@ -48,11 +58,17 @@ const Dashboard: React.FC<Props> = ({ user, onLogout, onOpenRules, onOpenLogs, o
   const [newCampaignName, setNewCampaignName] = useState('');
   const [error, setError] = useState('');
   const [mapUpload, setMapUpload] = useState<MapUploadState | null>(null);
+  const [mapTabs, setMapTabs] = useState<Record<number, 'world' | 'city' | 'dungeon'>>({});
+  const [managedUsers, setManagedUsers] = useState<ManagedUser[]>([]);
+  const [deletingUserId, setDeletingUserId] = useState<number | null>(null);
 
   useEffect(() => {
     if (user.role === 'player' || user.role === 'observer') {
       fetch('/api/player-view', { headers: { Authorization: `Bearer ${user.token}` } }).then(async response => { if (!response.ok) throw new Error('No campaign view is available'); return response.json(); }).then(view => { const map = view.activeMap || view.worldMap; if (map) onOpenMap(view.campaignId, map.id, map.type); else setError('The DM has not uploaded any maps yet.'); }).catch(err => setError(err.message));
-    } else fetchCampaigns();
+    } else {
+      fetchCampaigns();
+      if (user.role === 'dm') fetchUsers();
+    }
   }, []);
 
   if (user.role === 'player' || user.role === 'observer') return <div style={{ minHeight: '100vh', background: '#151922', color: '#fff', display: 'grid', placeItems: 'center' }}><div style={{ textAlign: 'center' }}><h2>Entering campaign…</h2><p>{error || 'Loading the map selected by your DM.'}</p><button onClick={onLogout}>Logout</button></div></div>;
@@ -73,6 +89,20 @@ const Dashboard: React.FC<Props> = ({ user, onLogout, onOpenRules, onOpenLogs, o
     } catch (err) {
       console.error(err);
     }
+  };
+  const fetchUsers = async () => {
+    const response = await fetch('/api/admin/users', { headers: { Authorization: `Bearer ${user.token}` } });
+    if (response.ok) setManagedUsers(await response.json());
+  };
+  const handleDeleteUser = async (managedUser: ManagedUser) => {
+    if (!window.confirm(`Permanently delete “${managedUser.username}” and all of their character, token, and roll data? This cannot be undone.`)) return;
+    setDeletingUserId(managedUser.id);
+    const response = await fetch(`/api/admin/users/${managedUser.id}`, { method: 'DELETE', headers: { Authorization: `Bearer ${user.token}` } });
+    const body = await response.json().catch(() => ({}));
+    setDeletingUserId(null);
+    if (!response.ok) { setError(body.message || `Could not delete ${managedUser.username}`); return; }
+    setError('');
+    await fetchUsers();
   };
   const fetchMaps = async (campaignId: number) => {
     const res = await fetch(`/api/campaigns/${campaignId}/maps`, {
@@ -117,6 +147,17 @@ const Dashboard: React.FC<Props> = ({ user, onLogout, onOpenRules, onOpenLogs, o
     fetchCampaigns();
   };
 
+  const handleDeleteMap = async (campaignId: number, map: MapItem) => {
+    if (!window.confirm(`Remove “${map.name}” and its tokens/map state? Its R2 image will remain available in the map library.`)) return;
+    const response = await fetch(`/api/maps/${map.id}`, { method: 'DELETE', headers: { Authorization: `Bearer ${user.token}` } });
+    if (response.ok) {
+      await fetchMaps(campaignId);
+      return;
+    }
+    const body = await response.json().catch(() => ({}));
+    setError(body.message || `Could not delete ${map.name}`);
+  };
+
   const handleUploadMap = async (campaignId: number) => {
     // Show file input and upload map as base64 JSON
     const input = document.createElement('input');
@@ -130,7 +171,7 @@ const Dashboard: React.FC<Props> = ({ user, onLogout, onOpenRules, onOpenLogs, o
         return;
       }
       const namePrompt = prompt('Map name?');
-      const typePrompt = prompt('Map type (world, town or dungeon)?', 'dungeon');
+      const typePrompt = prompt('Map type (world, city or dungeon)?', 'dungeon');
       const gridPrompt = prompt('Grid size in pixels (e.g., 50)?', '50');
       const reader = new FileReader();
       setMapUpload({ campaignId, stage: 'reading', percent: 0, message: `Reading ${file.name}…` });
@@ -151,7 +192,7 @@ const Dashboard: React.FC<Props> = ({ user, onLogout, onOpenRules, onOpenLogs, o
         const body = {
           campaignId: campaignId,
           name: namePrompt || file.name,
-          type: ['world', 'town', 'dungeon'].includes((typePrompt || '').toLowerCase()) ? (typePrompt || '').toLowerCase() : 'dungeon',
+          type: ['world', 'city', 'town', 'dungeon'].includes((typePrompt || '').toLowerCase()) ? ((typePrompt || '').toLowerCase() === 'town' ? 'city' : (typePrompt || '').toLowerCase()) : 'dungeon',
           gridSize: parseInt(gridPrompt || '50', 10),
           width: dimensions.width,
           height: dimensions.height,
@@ -214,6 +255,7 @@ const Dashboard: React.FC<Props> = ({ user, onLogout, onOpenRules, onOpenLogs, o
           </div>
         </div>
       {error && <p style={{ color: '#e57373' }}>{error}</p>}
+      {user.role === 'dm' && <BucketManager user={user} campaigns={campaigns} onMapImported={fetchMaps} />}
       {campaigns.map(c => (
         <div className="folio" key={c.id} style={{ borderRadius: '0.25rem', marginBottom: '0.75rem', padding: '0.9rem' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
@@ -227,22 +269,17 @@ const Dashboard: React.FC<Props> = ({ user, onLogout, onOpenRules, onOpenLogs, o
               <button onClick={() => handleDeleteCampaign(c.id)} style={{ padding: '0.25rem 0.5rem' }}>Delete</button>
             )}
           </div>
-          {/* Maps list */}
+          {/* Maps grouped by campaign-map category. Legacy town maps appear under Cities. */}
           <div style={{ marginTop: '0.5rem', marginLeft: '1rem' }}>
+            <div style={{display:'flex',gap:6,marginBottom:8}}>
+              {(['world','city','dungeon'] as const).map(category=><button key={category} onClick={()=>setMapTabs(current=>({...current,[c.id]:category}))} disabled={(mapTabs[c.id]||'world')===category}>{category==='world'?'World Map':category==='city'?'City Maps':'Dungeon Maps'}</button>)}
+            </div>
             {maps[c.id] && maps[c.id].length > 0 ? (
-              maps[c.id].map(m => (
+              maps[c.id].filter(m=>{const tab=mapTabs[c.id]||'world';return tab==='city'?m.type==='city'||m.type==='town':m.type===tab}).length ? maps[c.id].filter(m=>{const tab=mapTabs[c.id]||'world';return tab==='city'?m.type==='city'||m.type==='town':m.type===tab}).map(m => (
                 <div key={m.id} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.25rem' }}>
-                  <span>{m.name} <small style={{ color: '#888' }}>({m.type})</small></span>
-                  <div>
-                    <button onClick={() => onOpenMap(c.id, m.id, m.type)} style={{ marginRight: '0.5rem' }}>
-                      Open
-                    </button>
-                    {(user.role === 'dm' || user.role === 'co_dm') && c.owner_id === user.id && (
-                      <></>
-                    )}
-                  </div>
+                  <span>{m.name}</span><div><button onClick={() => onOpenMap(c.id, m.id, m.type)} style={{ marginRight: '0.5rem' }}>Open</button>{c.owner_id === user.id&&<button onClick={()=>handleDeleteMap(c.id,m)} style={{background:'#7a3030',color:'#fff'}}>Delete</button>}</div>
                 </div>
-              ))
+              )) : <p style={{color:'#888'}}>No maps in this category</p>
             ) : (
               <p style={{ color: '#888' }}>No maps</p>
             )}
@@ -259,6 +296,24 @@ const Dashboard: React.FC<Props> = ({ user, onLogout, onOpenRules, onOpenLogs, o
           </div>
         </div>
       ))}
+      {user.role === 'dm' && <section className="folio user-manager" style={{ borderRadius: '0.25rem', padding: '0.9rem' }}>
+        <div className="user-manager__heading">
+          <div><h3>User accounts</h3><p>Registered accounts that have used this VTT. Deleting an account also removes its character, token profile, owned tokens, and roll history.</p></div>
+          <button onClick={fetchUsers}>Refresh</button>
+        </div>
+        <div className="user-manager__list">
+          {managedUsers.map(managedUser => {
+            const itemCount = managedUser.data.characters + managedUser.data.token_profiles + managedUser.data.tokens + managedUser.data.roll_logs;
+            return <article key={managedUser.id} className="user-manager__row">
+              <span className={managedUser.online ? 'user-status user-status--online' : 'user-status'} title={managedUser.online ? 'Online now' : 'Offline'} />
+              <span><strong>{managedUser.username}</strong><small>{managedUser.role} · {managedUser.last_login_at ? `Last login ${new Date(managedUser.last_login_at).toLocaleString()}` : 'No recorded login yet'}</small></span>
+              <small>{itemCount} data item{itemCount === 1 ? '' : 's'}{managedUser.data.campaigns ? ` · ${managedUser.data.campaigns} campaign${managedUser.data.campaigns === 1 ? '' : 's'}` : ''}</small>
+              <button disabled={managedUser.id === user.id || deletingUserId === managedUser.id || managedUser.data.campaigns > 0} title={managedUser.id === user.id ? 'You cannot delete your current account' : managedUser.data.campaigns ? 'Delete this user’s campaigns first' : ''} onClick={() => handleDeleteUser(managedUser)}>{deletingUserId === managedUser.id ? 'Deleting…' : managedUser.id === user.id ? 'Current account' : 'Delete user & data'}</button>
+            </article>;
+          })}
+          {!managedUsers.length && <p>No user accounts found.</p>}
+        </div>
+      </section>}
     </div>
   );
 };

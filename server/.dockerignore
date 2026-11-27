@@ -1,2 +1,8 @@
 node_modules
 npm-debug.log
+data
+.env
+*.test.js
+recovery-check.js
+r2-diagnostic.js
+test-*.cjs

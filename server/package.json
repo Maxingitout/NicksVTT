@@ -4,12 +4,13 @@
   "description": "Self-hosted virtual tabletop backend",
   "main": "server.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon src/index.js"
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test persistence.test.js feats.test.js integration.test.js subclass-changes.test.js"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.0.0",
+    "@aws-sdk/client-s3": "^3.1179.0",
     "pdf-lib": "^1.17.1",
-    "sharp": "^0.34.0"
+    "sharp": "^0.35.5"
   }
 }

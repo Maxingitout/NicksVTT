@@ -1,0 +1,2516 @@
+{
+  "version": 1,
+  "source": "2024 Player’s Handbook",
+  "classes": {
+    "Barbarian": {
+      "Path of the Berserker": {
+        "3": [
+          {
+            "name": "Frenzy",
+            "description": "While raging, the first creature you hit on your turn with a Strength-based attack after using Reckless Attack takes extra damage. Roll a number of d6s equal to your Rage Damage bonus; the extra damage matches the attack’s damage type."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Mindless Rage",
+            "description": "While your Rage is active, you are immune to the Charmed and Frightened conditions. Entering Rage ends either condition on you."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Retaliation",
+            "description": "When a creature within 5 feet damages you, use your Reaction to make one melee attack against it with a weapon or Unarmed Strike."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Intimidating Presence",
+            "description": "As a Bonus Action, force chosen creatures in a 30-foot Emanation to make a Wisdom save against 8 + Strength modifier + Proficiency Bonus. A failed creature is Frightened for 1 minute and repeats the save at each turn’s end. Recharge on a Long Rest, or expend one Rage use to restore it."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Path of the Wild Heart": {
+        "3": [
+          {
+            "name": "Animal Speaker",
+            "description": "You can cast Beast Sense and Speak with Animals as rituals, using Wisdom as your spellcasting ability."
+          },
+          {
+            "name": "Rage of the Wilds",
+            "description": "Each time you Rage, choose Bear for resistance to every damage type except Force, Necrotic, Psychic, and Radiant; Eagle to take Disengage and Dash with the Rage Bonus Action and later use a Bonus Action for both; or Wolf to grant allies Advantage against enemies within 5 feet of you."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Aspect of the Wilds",
+            "description": "After each Long Rest choose Owl for 60-foot Darkvision or +60 feet to existing Darkvision, Panther for a Climb Speed equal to Speed, or Salmon for a Swim Speed equal to Speed."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Nature Speaker",
+            "description": "You can cast Commune with Nature as a ritual, using Wisdom as your spellcasting ability."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Power of the Wilds",
+            "description": "Each time you Rage choose Falcon for a hovering Fly Speed equal to Speed while unarmored, Lion to impose Disadvantage on nearby enemies attacking targets other than you or another Lion Barbarian, or Ram to knock a Large-or-smaller creature Prone when you hit it with a melee attack."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Path of the World Tree": {
+        "3": [
+          {
+            "name": "Vitality of the Tree",
+            "description": "When Rage starts, gain Temporary Hit Points equal to your Barbarian level. At the start of each raging turn, give another creature within 10 feet Temporary Hit Points equal to a number of d6s matching your Rage Damage bonus; all such points vanish when Rage ends."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Branches of the Tree",
+            "description": "When a visible creature starts its turn within 30 feet while you Rage, use a Reaction to force a Strength save against 8 + Strength modifier + Proficiency Bonus. On failure, teleport it beside you and optionally reduce its Speed to 0 for that turn."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Battering Roots",
+            "description": "On your turn, your reach with Heavy or Versatile melee weapons increases by 10 feet. Hits with those weapons can use Push or Topple in addition to another mastery property you are using."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Travel Along the Tree",
+            "description": "While raging, use a Bonus Action to teleport up to 60 feet to a visible unoccupied space. Once per Rage, extend this to 150 feet and carry up to six willing creatures within 10 feet; each arrives near your destination."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Path of the Zealot": {
+        "3": [
+          {
+            "name": "Divine Fury",
+            "description": "Once on each raging turn, the first creature you hit with a weapon or Unarmed Strike takes 1d6 plus half your Barbarian level extra Necrotic or Radiant damage."
+          },
+          {
+            "name": "Warrior of the Gods",
+            "description": "You have a pool of d12s used as a Bonus Action to heal yourself by the roll total. The pool starts with four dice, increases at Barbarian levels 6, 12, and 17, and fully refreshes on a Long Rest."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Fanatical Focus",
+            "description": "Once per active Rage, after failing a saving throw, reroll it with a bonus equal to your Rage Damage bonus and use the new result."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Zealous Presence",
+            "description": "As a Bonus Action, grant up to ten creatures within 60 feet Advantage on attack rolls and saving throws until your next turn starts. Recharge on a Long Rest or by expending a Rage use."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Rage of the Gods",
+            "description": "When Rage starts, assume a divine form for 1 minute or until reduced to 0 Hit Points, once per Long Rest: gain a hovering Fly Speed equal to Speed; resistance to Necrotic, Psychic, and Radiant damage; and a Reaction within 30 feet that spends Rage to change an ally’s Hit Points to your Barbarian level instead of 0."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      }
+    },
+    "Bard": {
+      "College of Dance": {
+        "3": [
+          {
+            "name": "Dazzling Footwork",
+            "description": "While unarmored and without a Shield, gain Advantage on dance-related Performance checks; AC equals 10 + Dexterity + Charisma; after spending Bardic Inspiration as an action, Bonus Action, or Reaction, make one Unarmed Strike as part of it; use Dexterity for Unarmed Strikes and replace their normal damage with your Bardic Inspiration die plus Dexterity modifier."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Inspiring Movement",
+            "description": "When a visible enemy ends its turn within 5 feet, use a Reaction and Bardic Inspiration to move up to half Speed, then move one willing ally within 30 feet up to half its Speed using its Reaction; neither movement provokes Opportunity Attacks."
+          },
+          {
+            "name": "Tandem Footwork",
+            "description": "When Initiative is rolled, spend Bardic Inspiration if conscious; you and visible or hearing allies within 30 feet add the Bardic Inspiration roll to Initiative."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Leading Evasion",
+            "description": "Your successful Dexterity save for half damage instead deals no damage, and a failed save deals half. Allies within 5 feet making the same save can share this benefit."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "College of Glamour": {
+        "3": [
+          {
+            "name": "Beguiling Magic",
+            "description": "Always prepare Charm Person and Mirror Image. After casting a slotted Enchantment or Illusion, once per Long Rest or Bardic Inspiration spent, force one visible creature within 60 feet to save or become Charmed or Frightened for 1 minute, repeating at each turn end."
+          },
+          {
+            "name": "Mantle of Inspiration",
+            "description": "As a Bonus Action spend Bardic Inspiration, roll the die, and choose up to your Charisma modifier creatures within 60 feet. Each gains Temporary Hit Points equal to twice the roll and may use its Reaction to move up to Speed without Opportunity Attacks."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Mantle of Majesty",
+            "description": "Always prepare Command. Once per Long Rest or by spending a level 3+ slot, use a Bonus Action to assume a 1-minute presence and cast Command as a Bonus Action without a slot each turn; creatures Charmed by you automatically fail that save."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Unbreakable Majesty",
+            "description": "As a Bonus Action, assume a majestic presence for 1 minute or until Incapacitated. The first attack that hits you on each turn instead misses unless its attacker succeeds on a Charisma save. Use once per Short or Long Rest."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "College of Lore": {
+        "3": [
+          {
+            "name": "Bonus Proficiencies",
+            "description": "Gain proficiency in three skills of your choice."
+          },
+          {
+            "name": "Cutting Words",
+            "description": "When a visible creature within 60 feet deals damage or succeeds on an ability check or attack, use a Reaction and Bardic Inspiration to subtract the Inspiration roll from its roll, reducing damage or potentially turning success into failure."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Magical Discoveries",
+            "description": "Choose two prepared spells from the Cleric, Druid, or Wizard lists; each must be a cantrip or a level you can cast. Replace one with another eligible spell whenever you gain a Bard level."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Peerless Skill",
+            "description": "After failing an ability check or attack roll, spend Bardic Inspiration and add its roll to the d20. If the result still fails, the use is not expended."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "College of Valor": {
+        "3": [
+          {
+            "name": "Combat Inspiration",
+            "description": "A creature holding your Bardic Inspiration can use its Reaction after an attack roll to add the die to AC against that attack, or roll it after hitting and add it to the attack’s damage."
+          },
+          {
+            "name": "Martial Training",
+            "description": "Gain Martial weapon and Medium armor training, and use Simple or Martial weapons as Bard spellcasting focuses."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Extra Attack",
+            "description": "Attack twice with the Attack action, and one attack may be replaced with a one-action cantrip."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Battle Magic",
+            "description": "After casting a spell with an action, make one weapon attack as a Bonus Action."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      }
+    },
+    "Cleric": {
+      "Life Domain": {
+        "3": [
+          {
+            "name": "Disciple of Life",
+            "description": "A slotted healing spell restores extra Hit Points equal to 2 + the slot level on the turn you cast it."
+          },
+          {
+            "name": "Life Domain Spells",
+            "description": "Always prepare the Life Domain spells for your Cleric level."
+          },
+          {
+            "name": "Preserve Life",
+            "description": "As a Magic action spend Channel Divinity, divide healing equal to five times Cleric level among Bloodied creatures within 30 feet; none can be raised above half maximum Hit Points."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Blessed Healer",
+            "description": "After a slotted spell heals creatures other than you, regain Hit Points equal to 2 + the slot level."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [],
+        "16": [],
+        "17": [
+          {
+            "name": "Supreme Healing",
+            "description": "When a spell or Channel Divinity would roll healing dice, use each die’s maximum instead."
+          }
+        ],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Light Domain": {
+        "3": [
+          {
+            "name": "Light Domain Spells",
+            "description": "Always prepare the Light Domain spells for your Cleric level."
+          },
+          {
+            "name": "Radiance of the Dawn",
+            "description": "As a Magic action spend Channel Divinity: dispel magical Darkness in a 30-foot Emanation and make chosen creatures there save Constitution, taking 2d10 + Cleric level Radiant damage on failure or half on success."
+          },
+          {
+            "name": "Warding Flare",
+            "description": "When a visible creature within 30 feet attacks, use a Reaction to impose Disadvantage. Uses equal Wisdom modifier per Long Rest."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Improved Warding Flare",
+            "description": "Warding Flare uses return on a Short or Long Rest. Whenever you use Warding Flare, give the attack’s target 2d6 + Wisdom modifier Temporary Hit Points, whether or not the attack misses."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [],
+        "16": [],
+        "17": [
+          {
+            "name": "Corona of Light",
+            "description": "As a Magic action create a dismissible 60-foot Bright Light aura for 1 minute. Enemies in it have Disadvantage on saves against Radiance of the Dawn and your Fire or Radiant spells. Uses equal Wisdom modifier per Long Rest."
+          }
+        ],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Trickery Domain": {
+        "3": [
+          {
+            "name": "Blessing of the Trickster",
+            "description": "As a Magic action grant yourself or a willing creature within 30 feet Advantage on Stealth checks until a Long Rest or until used again."
+          },
+          {
+            "name": "Invoke Duplicity",
+            "description": "As a Bonus Action spend Channel Divinity to create an intangible duplicate within 30 feet for 1 minute. Cast spells as if in its space; gain Advantage against creatures within 5 feet of it; move it 30 feet as a Bonus Action, within 120 feet."
+          },
+          {
+            "name": "Trickery Domain Spells",
+            "description": "Always prepare the Trickery Domain spells for your Cleric level."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Trickster’s Transposition",
+            "description": "Whenever the Bonus Action creates or moves your duplicate, you may teleport and swap places with it."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [],
+        "16": [],
+        "17": [
+          {
+            "name": "Improved Duplicity",
+            "description": "You and allies have Advantage against creatures within 5 feet of the duplicate. When it ends, heal yourself or a creature within 5 feet of it for Cleric level Hit Points."
+          }
+        ],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "War Domain": {
+        "3": [
+          {
+            "name": "Guided Strike",
+            "description": "When you or a creature within 30 feet misses an attack, spend Channel Divinity to add +10; aiding another creature uses your Reaction."
+          },
+          {
+            "name": "War Domain Spells",
+            "description": "Always prepare the War Domain spells for your Cleric level."
+          },
+          {
+            "name": "War Priest",
+            "description": "As a Bonus Action make one weapon or Unarmed Strike. Uses equal Wisdom modifier per Short or Long Rest."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "War God’s Blessing",
+            "description": "Spend Channel Divinity to cast Shield of Faith or Spiritual Weapon without a slot; it needs no Concentration and lasts 1 minute, ending early if recast, Incapacitated, or dead."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [],
+        "16": [],
+        "17": [
+          {
+            "name": "Avatar of Battle",
+            "description": "Gain resistance to Bludgeoning, Piercing, and Slashing damage."
+          }
+        ],
+        "18": [],
+        "19": [],
+        "20": []
+      }
+    },
+    "Druid": {
+      "Circle of the Land": {
+        "3": [
+          {
+            "name": "Circle of the Land Spells",
+            "description": "After each Long Rest choose arid, polar, temperate, or tropical land and always prepare its listed spells for your Druid level."
+          },
+          {
+            "name": "Land’s Aid",
+            "description": "As a Magic action spend Wild Shape and choose a point within 60 feet. A 10-foot Sphere forces chosen creatures to save Constitution, taking 2d6 Necrotic damage or half; one chosen creature heals 2d6. Both rolls become 3d6 at level 10 and 4d6 at level 14."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Natural Recovery",
+            "description": "Once per Long Rest cast one prepared level 1+ Circle spell without a slot. Also once per Long Rest after a Short Rest, recover slots with combined levels up to half Druid level, none level 6+."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Nature’s Ward",
+            "description": "Gain immunity to Poisoned and resistance determined by current land: Fire for arid, Cold for polar, Lightning for temperate, or Poison for tropical."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Nature’s Sanctuary",
+            "description": "As a Magic action spend Wild Shape to create a movable 15-foot Cube within 120 feet for 1 minute. You and allies inside have Half Cover and your current Nature’s Ward resistance; move it up to 60 feet as a Bonus Action."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Circle of the Moon": {
+        "3": [
+          {
+            "name": "Circle Forms",
+            "description": "Wild Shape maximum Challenge Rating equals Druid level divided by 3, AC can become 13 + Wisdom if higher than the Beast’s, and you gain Temporary Hit Points equal to three times Druid level."
+          },
+          {
+            "name": "Circle of the Moon Spells",
+            "description": "Always prepare the Moon spells for your Druid level and cast them while in Wild Shape."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Improved Circle Forms",
+            "description": "While Wild Shaped, attacks may deal normal damage or Radiant damage, and add Wisdom modifier to Constitution saves."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Moonlight Step",
+            "description": "As a Bonus Action teleport up to 30 feet and gain Advantage on the next attack before turn end. Uses equal Wisdom modifier per Long Rest, or restore uses by spending level 2+ spell slots."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Lunar Form",
+            "description": "Once per turn add 2d10 Radiant damage to a Wild Shape attack. Moonlight Step may carry one willing creature within 10 feet to a space within 10 feet of your destination."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Circle of the Sea": {
+        "3": [
+          {
+            "name": "Circle of the Sea Spells",
+            "description": "Always prepare the Sea spells for your Druid level."
+          },
+          {
+            "name": "Wrath of the Sea",
+            "description": "As a Bonus Action spend Wild Shape to create a 5-foot Emanation for 10 minutes. On later Bonus Actions choose a visible creature there; it saves Constitution or takes Cold damage equal to a number of d6s equal to Wisdom modifier and, if Large or smaller, is pushed up to 15 feet."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Aquatic Affinity",
+            "description": "Wrath of the Sea expands to 10 feet and you gain a Swim Speed equal to Speed."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Stormborn",
+            "description": "While Wrath of the Sea is active, gain a Fly Speed equal to Speed and resistance to Cold, Lightning, and Thunder damage."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Oceanic Gift",
+            "description": "Manifest Wrath of the Sea around a willing creature within 60 feet; it uses your spell save DC and Wisdom modifier. By spending two Wild Shape uses, manifest it around both that creature and yourself."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Circle of the Stars": {
+        "3": [
+          {
+            "name": "Star Map",
+            "description": "Choose the form of your Star Map, a Tiny object usable as a Druid focus. While holding it, Guidance and Guiding Bolt are prepared. Cast Guiding Bolt without a slot a number of times equal to Wisdom modifier (minimum 1) per Long Rest. Replace a lost map with a 1-hour ceremony."
+          },
+          {
+            "name": "Starry Form",
+            "description": "As a Bonus Action spend Wild Shape for a 10-minute form: Archer makes a 60-foot ranged spell attack for 1d8 + Wisdom Radiant damage when activated and as later Bonus Actions; Chalice adds 1d8 + Wisdom healing to another creature after a healing spell; Dragon treats Intelligence/Wisdom checks and Concentration Constitution saves of 9 or lower as 10."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Cosmic Omen",
+            "description": "After each Long Rest roll a die. Even grants Wisdom-modifier uses of a 30-foot Reaction adding 1d6 to a creature’s D20 Test; odd instead subtracts 1d6."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Twinkling Constellations",
+            "description": "Archer and Chalice dice become 2d8; Dragon grants a hovering 20-foot Fly Speed. Change constellation at the start of each Starry Form turn."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Full of Stars",
+            "description": "While in Starry Form, gain resistance to Bludgeoning, Piercing, and Slashing damage."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      }
+    },
+    "Fighter": {
+      "Battle Master": {
+        "3": [
+          {
+            "name": "Combat Superiority",
+            "description": "Learn three maneuvers, plus two more at Fighter levels 7, 10 and 15. You have four d8 Superiority Dice, increasing to five dice at level 7 and six at level 15. Regain all dice on a Short or Long Rest. Maneuver save DC equals 8 + Strength or Dexterity modifier + Proficiency Bonus. Use only one maneuver per attack."
+          },
+          {
+            "name": "Student of War",
+            "description": "Gain proficiency with one Artisan’s Tool and one skill from the Battle Master list."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          {
+            "name": "Know Your Enemy",
+            "description": "As a Bonus Action, study a creature you can see within 30 feet to learn its damage immunities, resistances and vulnerabilities. Use once per Long Rest, or expend one Superiority Die to restore the use."
+          }
+        ],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Improved Combat Superiority",
+            "description": "Superiority Dice become d10s."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [
+          {
+            "name": "Relentless",
+            "description": "Once per turn when using a maneuver, you can roll a d8 instead of expending a Superiority Die. You need not empty your dice pool first."
+          }
+        ],
+        "16": [],
+        "17": [],
+        "18": [
+          {
+            "name": "Ultimate Combat Superiority",
+            "description": "Superiority Dice become d12s."
+          }
+        ],
+        "19": [],
+        "20": []
+      },
+      "Champion": {
+        "3": [
+          {
+            "name": "Improved Critical",
+            "description": "Weapon and Unarmed Strike attack rolls score a Critical Hit on 19 or 20."
+          },
+          {
+            "name": "Remarkable Athlete",
+            "description": "Gain Advantage on Initiative and Athletics checks; immediately after a Critical Hit, move up to half Speed without provoking Opportunity Attacks."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          {
+            "name": "Additional Fighting Style",
+            "description": "Gain another Fighting Style feat."
+          }
+        ],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Heroic Warrior",
+            "description": "At the start of your turn in combat, gain Heroic Inspiration if you do not have it."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [
+          {
+            "name": "Superior Critical",
+            "description": "Weapon and Unarmed Strike attack rolls score a Critical Hit on 18–20."
+          }
+        ],
+        "16": [],
+        "17": [],
+        "18": [
+          {
+            "name": "Survivor",
+            "description": "Gain Advantage on Death Saves and treat 18–20 as a natural 20. At each turn start while Bloodied with at least 1 Hit Point, regain 5 + Constitution modifier Hit Points."
+          }
+        ],
+        "19": [],
+        "20": []
+      },
+      "Eldritch Knight": {
+        "3": [
+          {
+            "name": "Spellcasting",
+            "description": "Prepare Wizard spells using Intelligence with the Eldritch Knight cantrip, prepared-spell, and slot progression; use an Arcane Focus and replace prepared spells as Fighter levels are gained."
+          },
+          {
+            "name": "War Bond",
+            "description": "Bond up to two weapons by a 1-hour ritual. You cannot be disarmed of a bonded weapon while conscious and can summon one to your hand as a Bonus Action while on the same plane."
+          },
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 3, you know 2 Wizard cantrips, prepare 3 level 1+ Wizard spells, and have 2 level 1 spell slots."
+          }
+        ],
+        "4": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 4, you know 2 Wizard cantrips, prepare 4 level 1+ Wizard spells, and have 3 level 1 spell slots."
+          }
+        ],
+        "5": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 5, you know 2 Wizard cantrips, prepare 4 level 1+ Wizard spells, and have 3 level 1 spell slots."
+          }
+        ],
+        "6": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 6, you know 2 Wizard cantrips, prepare 4 level 1+ Wizard spells, and have 3 level 1 spell slots."
+          }
+        ],
+        "7": [
+          {
+            "name": "War Magic",
+            "description": "When taking the Attack action, replace one attack with a one-action cantrip."
+          },
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 7, you know 2 Wizard cantrips, prepare 5 level 1+ Wizard spells, and have 4 level 1, 2 level 2 spell slots."
+          }
+        ],
+        "8": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 8, you know 2 Wizard cantrips, prepare 6 level 1+ Wizard spells, and have 4 level 1, 2 level 2 spell slots."
+          }
+        ],
+        "9": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 9, you know 2 Wizard cantrips, prepare 6 level 1+ Wizard spells, and have 4 level 1, 2 level 2 spell slots."
+          }
+        ],
+        "10": [
+          {
+            "name": "Eldritch Strike",
+            "description": "A creature hit by your weapon attack has Disadvantage on its next save against a spell you cast before your next turn ends."
+          },
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 10, you know 3 Wizard cantrips, prepare 7 level 1+ Wizard spells, and have 4 level 1, 3 level 2 spell slots."
+          }
+        ],
+        "11": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 11, you know 3 Wizard cantrips, prepare 8 level 1+ Wizard spells, and have 4 level 1, 3 level 2 spell slots."
+          }
+        ],
+        "12": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 12, you know 3 Wizard cantrips, prepare 8 level 1+ Wizard spells, and have 4 level 1, 3 level 2 spell slots."
+          }
+        ],
+        "13": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 13, you know 3 Wizard cantrips, prepare 9 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 2 level 3 spell slots."
+          }
+        ],
+        "14": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 14, you know 3 Wizard cantrips, prepare 10 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 2 level 3 spell slots."
+          }
+        ],
+        "15": [
+          {
+            "name": "Arcane Charge",
+            "description": "When using Action Surge, teleport up to 30 feet to a visible unoccupied space before or after the additional action."
+          },
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 15, you know 3 Wizard cantrips, prepare 10 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 2 level 3 spell slots."
+          }
+        ],
+        "16": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 16, you know 3 Wizard cantrips, prepare 11 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 3 level 3 spell slots."
+          }
+        ],
+        "17": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 17, you know 3 Wizard cantrips, prepare 11 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 3 level 3 spell slots."
+          }
+        ],
+        "18": [
+          {
+            "name": "Improved War Magic",
+            "description": "When taking the Attack action, replace two attacks with one level 1 or 2 Wizard spell with a one-action casting time."
+          },
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 18, you know 3 Wizard cantrips, prepare 11 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 3 level 3 spell slots."
+          }
+        ],
+        "19": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 19, you know 3 Wizard cantrips, prepare 12 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 3 level 3, 1 level 4 spell slots."
+          }
+        ],
+        "20": [
+          {
+            "name": "Eldritch Knight Spellcasting Progression",
+            "description": "At Fighter level 20, you know 3 Wizard cantrips, prepare 13 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 3 level 3, 1 level 4 spell slots."
+          }
+        ]
+      },
+      "Psi Warrior": {
+        "3": [
+          {
+            "name": "Psionic Power",
+            "description": "Gain Psionic Energy Dice, scaling from four d6s to twelve d12s. Recover one on a Short Rest and all on a Long Rest. Spend them for a 30-foot Reaction reducing damage by die + Intelligence, once-per-turn Psionic Strike adding die + Intelligence Force damage, or a Magic action telekinetically moving a Large-or-smaller target up to 30 feet."
+          },
+          {
+            "name": "Psionic Energy Dice Progression",
+            "description": "Your Psionic Energy Dice pool is now 4d6. You regain one expended die after a Short Rest and all expended dice after a Long Rest."
+          }
+        ],
+        "4": [],
+        "5": [
+          {
+            "name": "Psionic Energy Dice Progression",
+            "description": "Your Psionic Energy Dice pool is now 6d8. You regain one expended die after a Short Rest and all expended dice after a Long Rest."
+          }
+        ],
+        "6": [],
+        "7": [
+          {
+            "name": "Telekinetic Adept",
+            "description": "As a Bonus Action gain a Fly Speed equal to twice Speed for the turn, once per Short/Long Rest or one die. Psionic Strike can force a Strength save to knock Prone or move the target 10 feet."
+          }
+        ],
+        "8": [],
+        "9": [
+          {
+            "name": "Psionic Energy Dice Progression",
+            "description": "Your Psionic Energy Dice pool is now 8d8. You regain one expended die after a Short Rest and all expended dice after a Long Rest."
+          }
+        ],
+        "10": [
+          {
+            "name": "Guarded Mind",
+            "description": "Gain Psychic resistance; when your turn starts Charmed or Frightened, spend a Psionic Energy Die to end every such effect on yourself."
+          }
+        ],
+        "11": [
+          {
+            "name": "Psionic Energy Dice Progression",
+            "description": "Your Psionic Energy Dice pool is now 8d10. You regain one expended die after a Short Rest and all expended dice after a Long Rest."
+          }
+        ],
+        "12": [],
+        "13": [
+          {
+            "name": "Psionic Energy Dice Progression",
+            "description": "Your Psionic Energy Dice pool is now 10d10. You regain one expended die after a Short Rest and all expended dice after a Long Rest."
+          }
+        ],
+        "14": [],
+        "15": [
+          {
+            "name": "Bulwark of Force",
+            "description": "As a Bonus Action grant Half Cover for 1 minute to up to Intelligence modifier creatures within 30 feet. Recharge on a Long Rest or by spending a Psionic Energy Die."
+          }
+        ],
+        "16": [],
+        "17": [
+          {
+            "name": "Psionic Energy Dice Progression",
+            "description": "Your Psionic Energy Dice pool is now 12d12. You regain one expended die after a Short Rest and all expended dice after a Long Rest."
+          }
+        ],
+        "18": [
+          {
+            "name": "Telekinetic Master",
+            "description": "Always prepare Telekinesis and cast it once per Long Rest without a slot or components, or restore it with a Psionic Energy Die. While concentrating on that casting, make one weapon attack as a Bonus Action each turn."
+          }
+        ],
+        "19": [],
+        "20": []
+      }
+    },
+    "Monk": {
+      "Warrior of Mercy": {
+        "3": [
+          {
+            "name": "Hand of Healing",
+            "description": "As a Magic action, expend 1 Focus Point and touch a creature to restore Hit Points equal to one roll of your Martial Arts die plus your Wisdom modifier. When using Flurry of Blows, you can replace one Unarmed Strike with this healing without spending another Focus Point."
+          },
+          {
+            "name": "Hand of Harm",
+            "description": "Once per turn when you hit with an Unarmed Strike and deal damage, expend 1 Focus Point to deal extra Necrotic damage equal to one Martial Arts die plus your Wisdom modifier."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Physician’s Touch",
+            "description": "Hand of Healing can also end one of these conditions on its target: Blinded, Deafened, Paralyzed, Poisoned, or Stunned. A creature damaged by Hand of Harm also has the Poisoned condition until the end of your next turn."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [
+          {
+            "name": "Flurry of Healing and Harm",
+            "description": "When using Flurry of Blows, replace each Unarmed Strike with Hand of Healing without spending Focus Points for the healing. In addition, once per turn when a Flurry of Blows strike deals damage, use Hand of Harm without spending its Focus Point."
+          }
+        ],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [],
+        "16": [],
+        "17": [
+          {
+            "name": "Hand of Ultimate Mercy",
+            "description": "As a Magic action, touch a creature that died within the past 24 hours and expend 5 Focus Points. It returns with 4d10 plus your Wisdom modifier Hit Points, and Blinded, Deafened, Paralyzed, Poisoned, and Stunned are removed. Once used, this feature recharges on a Long Rest."
+          }
+        ],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Warrior of Shadow": {
+        "3": [
+          {
+            "name": "Shadow Arts",
+            "description": "Spend 1 Focus Point to cast Darkness without components. You can see within it and move its area up to 60 feet at the start of each turn while it persists. You also gain 60-foot Darkvision, or extend existing Darkvision by 60 feet, and know Minor Illusion using Wisdom."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Shadow Step",
+            "description": "While entirely in Dim Light or Darkness, use a Bonus Action to teleport up to 60 feet to an unoccupied space you can see that is also in Dim Light or Darkness. You then have Advantage on your next melee attack before the turn ends."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [
+          {
+            "name": "Improved Shadow Step",
+            "description": "When using Shadow Step, spend 1 Focus Point to ignore the requirement that you begin and end in Dim Light or Darkness, and make one Unarmed Strike immediately after teleporting as part of the same Bonus Action."
+          }
+        ],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [],
+        "16": [],
+        "17": [
+          {
+            "name": "Cloak of Shadows",
+            "description": "While entirely in Dim Light or Darkness, use a Magic action and spend 3 Focus Points to become Invisible for 1 minute, until Incapacitated, or until ending a turn in Bright Light. You can move through occupied spaces as Difficult Terrain and use Flurry of Blows without spending Focus Points."
+          }
+        ],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Warrior of the Elements": {
+        "3": [
+          {
+            "name": "Elemental Attunement",
+            "description": "At the start of your turn, spend 1 Focus Point for 10 minutes of elemental power: Unarmed Strikes gain 10 feet of reach; their damage can become Acid, Cold, Fire, Lightning, or Thunder; and once per turn a hit can force a Strength save to push or pull the target 10 feet."
+          },
+          {
+            "name": "Manipulate Elements",
+            "description": "You know the Elementalism spell and use Wisdom as its spellcasting ability."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Elemental Burst",
+            "description": "As a Magic action, spend 2 Focus Points and choose Acid, Cold, Fire, Lightning, or Thunder. Creatures in a 20-foot-radius Sphere within 120 feet make a Dexterity save, taking three Martial Arts dice of that damage on failure or half on success."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [
+          {
+            "name": "Stride of the Elements",
+            "description": "While Elemental Attunement is active, you have a Fly Speed and Swim Speed equal to your Speed."
+          }
+        ],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [],
+        "16": [],
+        "17": [
+          {
+            "name": "Elemental Epitome",
+            "description": "While Elemental Attunement is active, choose Acid, Cold, Fire, Lightning, or Thunder resistance at each turn start; Step of the Wind increases Speed by 20 feet and damages nearby creatures once per turn for one Martial Arts die; and once per turn an Unarmed Strike deals one extra Martial Arts die of its damage type."
+          }
+        ],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Warrior of the Open Hand": {
+        "3": [
+          {
+            "name": "Open Hand Technique",
+            "description": "Whenever you hit with an attack granted by Flurry of Blows, choose one effect: prevent the target’s Opportunity Attacks until its next turn starts; force a Strength save or push it up to 15 feet; or force a Dexterity save or knock it Prone."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Wholeness of Body",
+            "description": "As a Bonus Action, roll your Martial Arts die and regain Hit Points equal to the roll plus your Wisdom modifier, minimum 1. Uses equal your Wisdom modifier, minimum one, and all uses recharge on a Long Rest."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [
+          {
+            "name": "Fleet Step",
+            "description": "Whenever you take a Bonus Action other than Step of the Wind, you can also use Step of the Wind immediately after that Bonus Action."
+          }
+        ],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [],
+        "16": [],
+        "17": [
+          {
+            "name": "Quivering Palm",
+            "description": "When an Unarmed Strike hits, spend 4 Focus Points to begin vibrations lasting your Monk level in days. Later, take an action to end them on the same plane: the target makes a Constitution save and takes 10d12 Force damage on failure or half on success. Only one creature can be affected at a time."
+          }
+        ],
+        "18": [],
+        "19": [],
+        "20": []
+      }
+    },
+    "Paladin": {
+      "Oath of the Ancients": {
+        "3": [
+          {
+            "name": "Oath of the Ancients Spells",
+            "description": "Always prepare Ensnaring Strike and Speak with Animals. At Paladin levels 5, 9, 13, and 17, the oath adds Moonbeam and Misty Step; Plant Growth and Protection from Energy; Ice Storm and Stoneskin; then Commune with Nature and Tree Stride."
+          },
+          {
+            "name": "Nature’s Wrath",
+            "description": "As a Magic action, expend Channel Divinity and choose creatures you can see within 15 feet. Each makes a Strength save or is Restrained for 1 minute, repeating the save at the end of each turn."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          {
+            "name": "Aura of Warding",
+            "description": "While in your Aura of Protection, you and your allies have Resistance to Necrotic, Psychic, and Radiant damage."
+          }
+        ],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [
+          {
+            "name": "Undying Sentinel",
+            "description": "When reduced to 0 Hit Points without being killed outright, you can instead drop to 1 Hit Point and regain Hit Points equal to three times your Paladin level. This recharges on a Long Rest, and you suffer none of the drawbacks of old age."
+          }
+        ],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": [
+          {
+            "name": "Elder Champion",
+            "description": "As a Bonus Action for 1 minute, empower your Aura of Protection: enemies in it have Disadvantage on saves against your spells and Channel Divinity; regain 10 Hit Points at each turn start; and cast one-action spells as Bonus Actions. Recharge on a Long Rest or by expending a level 5 spell slot."
+          }
+        ]
+      },
+      "Oath of Devotion": {
+        "3": [
+          {
+            "name": "Oath of Devotion Spells",
+            "description": "Always prepare Protection from Evil and Good and Shield of Faith. At Paladin levels 5, 9, 13, and 17, the oath adds Aid and Zone of Truth; Beacon of Hope and Dispel Magic; Freedom of Movement and Guardian of Faith; then Commune and Flame Strike."
+          },
+          {
+            "name": "Sacred Weapon",
+            "description": "When you take the Attack action, expend Channel Divinity to imbue one held Melee weapon for 10 minutes. Add your Charisma modifier to its attack rolls, its damage can be Radiant, and it sheds Bright Light for 20 feet and Dim Light for 20 feet more."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          {
+            "name": "Aura of Devotion",
+            "description": "You and your allies are immune to the Charmed condition while in your Aura of Protection. A Charmed ally entering the aura has that condition suppressed while there."
+          }
+        ],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [
+          {
+            "name": "Smite of Protection",
+            "description": "Whenever you cast Divine Smite, you and your allies have Half Cover while in your Aura of Protection until the start of your next turn."
+          }
+        ],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": [
+          {
+            "name": "Holy Nimbus",
+            "description": "As a Bonus Action for 10 minutes, empower your Aura of Protection with sunlight. You have Advantage on saves forced by Fiends or Undead, and an enemy starting its turn in the aura takes Radiant damage equal to Charisma modifier plus Proficiency Bonus. Recharge on a Long Rest or with a level 5 spell slot."
+          }
+        ]
+      },
+      "Oath of Glory": {
+        "3": [
+          {
+            "name": "Oath of Glory Spells",
+            "description": "Always prepare Guiding Bolt and Heroism. At Paladin levels 5, 9, 13, and 17, the oath adds Enhance Ability and Magic Weapon; Haste and Protection from Energy; Compulsion and Freedom of Movement; then Legend Lore and Yolande’s Regal Presence."
+          },
+          {
+            "name": "Peerless Athlete",
+            "description": "As a Bonus Action, expend Channel Divinity for 1 hour of Advantage on Athletics and Acrobatics checks and 10 additional feet of long and high jump distance. The extra distance costs movement normally."
+          },
+          {
+            "name": "Inspiring Smite",
+            "description": "Immediately after casting Divine Smite, expend Channel Divinity and distribute Temporary Hit Points equal to 2d8 plus your Paladin level among creatures of your choice within 30 feet, including yourself."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          {
+            "name": "Aura of Alacrity",
+            "description": "Your Speed increases by 10 feet. An ally that enters your Aura of Protection or starts its turn there also gains 10 feet of Speed until the end of its next turn."
+          }
+        ],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [
+          {
+            "name": "Glorious Defense",
+            "description": "When you or a creature you can see within 10 feet is hit by an attack, use a Reaction to add Charisma modifier (minimum +1) to its AC for that attack. If it misses, make one weapon attack against the attacker if in range. Uses equal Charisma modifier (minimum 1) per Long Rest."
+          }
+        ],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": [
+          {
+            "name": "Living Legend",
+            "description": "As a Bonus Action for 10 minutes, gain Advantage on Charisma checks; once per turn turn a missed weapon attack into a hit; and reroll a failed saving throw, using the new roll. Recharge on a Long Rest or by expending a level 5 spell slot."
+          }
+        ]
+      },
+      "Oath of Vengeance": {
+        "3": [
+          {
+            "name": "Oath of Vengeance Spells",
+            "description": "Always prepare Bane and Hunter’s Mark. At Paladin levels 5, 9, 13, and 17, the oath adds Hold Person and Misty Step; Haste and Protection from Energy; Banishment and Dimension Door; then Hold Monster and Scrying."
+          },
+          {
+            "name": "Vow of Enmity",
+            "description": "When taking the Attack action, expend Channel Divinity to mark one creature you can see within 30 feet for 1 minute, gaining Advantage on attacks against it. If it drops to 0 Hit Points before the vow ends, transfer the vow to another visible creature within 30 feet without an action."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          {
+            "name": "Relentless Avenger",
+            "description": "When your Opportunity Attack hits, reduce the target’s Speed to 0 for the rest of the turn. As part of that Reaction, move up to half your Speed without provoking Opportunity Attacks."
+          }
+        ],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [
+          {
+            "name": "Soul of Vengeance",
+            "description": "When the target of your Vow of Enmity makes an attack roll, use your Reaction to make a melee attack against it if it is within range."
+          }
+        ],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": [
+          {
+            "name": "Avenging Angel",
+            "description": "As a Bonus Action for 10 minutes, gain a hovering Fly Speed of 60 feet. Enemies starting their turns in your Aura of Protection must save Wisdom or be Frightened for 1 minute or until damaged; attacks against those Frightened creatures have Advantage. Use once per Long Rest, or expend a level 5 spell slot to restore the use."
+          }
+        ]
+      }
+    },
+    "Ranger": {
+      "Beast Master": {
+        "3": [
+          {
+            "name": "Primal Companion",
+            "description": "Summon a Beast of the Land, Sea, or Sky whose stat block scales with your Proficiency Bonus, spell attack modifier, and Ranger level. It acts during your turn, Dodges unless commanded, and can take another action when you use a Bonus Action or replace one of your attacks. Restore or replace it using a spell slot or after a Long Rest."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          {
+            "name": "Exceptional Training",
+            "description": "Whenever you command your Primal Companion to take an action, it can also Dash, Disengage, Dodge, or Help as a Bonus Action. Its attacks can deal Force damage instead of their normal damage type."
+          }
+        ],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [
+          {
+            "name": "Bestial Fury",
+            "description": "When commanded to take the Beast’s Strike action, your companion can use it twice. Once per turn when it hits the target of your Hunter’s Mark, it also deals the spell’s extra Force damage."
+          }
+        ],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [
+          {
+            "name": "Share Spells",
+            "description": "When you cast a spell targeting yourself, you can also affect your Primal Companion with it while the companion is within 30 feet."
+          }
+        ],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Fey Wanderer": {
+        "3": [
+          {
+            "name": "Fey Wanderer Spells",
+            "description": "Always prepare Charm Person. At Ranger levels 5, 9, 13, and 17, also prepare Misty Step, Summon Fey, Dimension Door, and Mislead respectively."
+          },
+          {
+            "name": "Dreadful Strikes",
+            "description": "When a weapon attack hits, deal an extra 1d4 Psychic damage. Each target can take this extra damage only once per turn. The extra damage becomes 1d6 at Ranger level 11."
+          },
+          {
+            "name": "Otherworldly Glamour",
+            "description": "Add your Wisdom modifier to Charisma checks and gain proficiency in Deception, Performance, or Persuasion."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          {
+            "name": "Beguiling Twist",
+            "description": "Gain Advantage on saves to avoid or end Charmed or Frightened. When you or a creature you can see within 120 feet succeeds on such a save, use a Reaction to force a different visible creature within 120 feet to save Wisdom or become Charmed or Frightened for 1 minute. It repeats the save at each turn’s end."
+          }
+        ],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [
+          {
+            "name": "Fey Reinforcements",
+            "description": "Summon Fey is always prepared and needs no material component. Cast it once per Long Rest without a spell slot, and when you cast it you may remove Concentration by shortening its duration to 1 minute."
+          }
+        ],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [
+          {
+            "name": "Misty Wanderer",
+            "description": "Cast Misty Step without a spell slot a number of times equal to your Wisdom modifier per Long Rest. Whenever you cast it, bring one willing creature within 5 feet; it teleports to a space within 5 feet of your destination."
+          }
+        ],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Gloom Stalker": {
+        "3": [
+          {
+            "name": "Gloom Stalker Spells",
+            "description": "Always prepare Disguise Self. At Ranger levels 5, 9, 13, and 17, also prepare Rope Trick, Fear, Greater Invisibility, and Seeming respectively."
+          },
+          {
+            "name": "Dread Ambusher",
+            "description": "Add your Wisdom modifier to Initiative and gain 10 feet of Speed until the end of your first turn. When a weapon attack hits, you can deal an extra 2d6 Psychic damage a number of times equal to your Wisdom modifier per Long Rest."
+          },
+          {
+            "name": "Umbral Sight",
+            "description": "Gain 60-foot Darkvision, or extend existing Darkvision by 60 feet. While entirely in Darkness, you are Invisible to creatures that rely on Darkvision to see you there."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          {
+            "name": "Iron Mind",
+            "description": "Gain proficiency in Wisdom saving throws. If already proficient, instead gain proficiency in Intelligence or Charisma saving throws."
+          }
+        ],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [
+          {
+            "name": "Stalker’s Flurry",
+            "description": "Dread Ambusher’s Psychic damage becomes 2d8. When using it, also choose Sudden Strike to attack a different creature within 5 feet of the target, or Mass Fear to force the target and creatures within 10 feet to save Wisdom or become Frightened until your next turn."
+          }
+        ],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [
+          {
+            "name": "Shadowy Dodge",
+            "description": "When a creature makes an attack roll against you, use a Reaction to impose Disadvantage. After the attack hits or misses, teleport up to 30 feet to a visible unoccupied space."
+          }
+        ],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Hunter": {
+        "3": [
+          {
+            "name": "Hunter’s Lore",
+            "description": "While a creature is marked by your Hunter’s Mark, you know whether it has any Immunities, Resistances, or Vulnerabilities, and what they are."
+          },
+          {
+            "name": "Hunter’s Prey",
+            "description": "Choose after each Short or Long Rest: Colossus Slayer deals an extra 1d8 damage once per turn to a creature below its Hit Point maximum; Horde Breaker makes one additional weapon attack against a different creature within 5 feet of the original target and in range."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          {
+            "name": "Defensive Tactics",
+            "description": "Choose after each Short or Long Rest: Escape the Horde gives Opportunity Attacks against you Disadvantage; Multiattack Defense gives a creature Disadvantage on further attacks against you during a turn after it hits you."
+          }
+        ],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [
+          {
+            "name": "Superior Hunter’s Prey",
+            "description": "Once per turn when Hunter’s Mark deals its extra damage, you can also deal that extra damage to a different creature you can see within 30 feet of the marked target."
+          }
+        ],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [
+          {
+            "name": "Superior Hunter’s Defense",
+            "description": "When you take damage, use a Reaction to gain Resistance to that damage and all other damage of the same type until the end of the current turn."
+          }
+        ],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      }
+    },
+    "Rogue": {
+      "Arcane Trickster": {
+        "3": [
+          {
+            "name": "Spellcasting",
+            "description": "Use Intelligence to prepare and cast Wizard spells with the Arcane Trickster cantrip, prepared-spell, and slot progression. Mage Hand is always prepared and gains the extra uses described by Mage Hand Legerdemain."
+          },
+          {
+            "name": "Mage Hand Legerdemain",
+            "description": "You can cast Mage Hand as a Bonus Action and make the hand Invisible. Control it as a Bonus Action and make Dexterity (Sleight of Hand) checks through it."
+          },
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 3, you know 3 Wizard cantrips including Mage Hand, prepare 3 level 1+ Wizard spells, and have 2 level 1 spell slots."
+          }
+        ],
+        "4": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 4, you know 3 Wizard cantrips including Mage Hand, prepare 4 level 1+ Wizard spells, and have 3 level 1 spell slots."
+          }
+        ],
+        "5": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 5, you know 3 Wizard cantrips including Mage Hand, prepare 4 level 1+ Wizard spells, and have 3 level 1 spell slots."
+          }
+        ],
+        "6": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 6, you know 3 Wizard cantrips including Mage Hand, prepare 4 level 1+ Wizard spells, and have 3 level 1 spell slots."
+          }
+        ],
+        "7": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 7, you know 3 Wizard cantrips including Mage Hand, prepare 5 level 1+ Wizard spells, and have 4 level 1, 2 level 2 spell slots."
+          }
+        ],
+        "8": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 8, you know 3 Wizard cantrips including Mage Hand, prepare 6 level 1+ Wizard spells, and have 4 level 1, 2 level 2 spell slots."
+          }
+        ],
+        "9": [
+          {
+            "name": "Magical Ambush",
+            "description": "If you have the Invisible condition when casting a spell on a creature, it has Disadvantage on any saving throw it makes against that spell during the same turn."
+          },
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 9, you know 3 Wizard cantrips including Mage Hand, prepare 6 level 1+ Wizard spells, and have 4 level 1, 2 level 2 spell slots."
+          }
+        ],
+        "10": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 10, you know 4 Wizard cantrips including Mage Hand, prepare 7 level 1+ Wizard spells, and have 4 level 1, 3 level 2 spell slots."
+          }
+        ],
+        "11": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 11, you know 4 Wizard cantrips including Mage Hand, prepare 8 level 1+ Wizard spells, and have 4 level 1, 3 level 2 spell slots."
+          }
+        ],
+        "12": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 12, you know 4 Wizard cantrips including Mage Hand, prepare 8 level 1+ Wizard spells, and have 4 level 1, 3 level 2 spell slots."
+          }
+        ],
+        "13": [
+          {
+            "name": "Versatile Trickster",
+            "description": "When using the Trip option of Cunning Strike, you can also target another creature within 5 feet of your Mage Hand, forcing that creature to make the same Dexterity save or fall Prone."
+          },
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 13, you know 4 Wizard cantrips including Mage Hand, prepare 9 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 2 level 3 spell slots."
+          }
+        ],
+        "14": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 14, you know 4 Wizard cantrips including Mage Hand, prepare 10 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 2 level 3 spell slots."
+          }
+        ],
+        "15": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 15, you know 4 Wizard cantrips including Mage Hand, prepare 10 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 2 level 3 spell slots."
+          }
+        ],
+        "16": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 16, you know 4 Wizard cantrips including Mage Hand, prepare 11 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 3 level 3 spell slots."
+          }
+        ],
+        "17": [
+          {
+            "name": "Spell Thief",
+            "description": "Immediately after a creature casts a spell targeting you or including you in its area, use a Reaction to force an Intelligence save. On failure, negate its effect on you. If it is level 1+ and a level you can cast, prepare it for 8 hours and prevent its caster from casting it during that time. It need not be a Wizard spell. After stealing a spell, recharge on a Long Rest."
+          },
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 17, you know 4 Wizard cantrips including Mage Hand, prepare 11 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 3 level 3 spell slots."
+          }
+        ],
+        "18": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 18, you know 4 Wizard cantrips including Mage Hand, prepare 11 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 3 level 3 spell slots."
+          }
+        ],
+        "19": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 19, you know 4 Wizard cantrips including Mage Hand, prepare 12 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 3 level 3, 1 level 4 spell slots."
+          }
+        ],
+        "20": [
+          {
+            "name": "Arcane Trickster Spellcasting Progression",
+            "description": "At Rogue level 20, you know 4 Wizard cantrips including Mage Hand, prepare 13 level 1+ Wizard spells, and have 4 level 1, 3 level 2, 3 level 3, 1 level 4 spell slots."
+          }
+        ]
+      },
+      "Assassin": {
+        "3": [
+          {
+            "name": "Assassinate",
+            "description": "Gain Advantage on Initiative. In the first round, gain Advantage on attacks against creatures that have not taken a turn. Any target you hit with Sneak Attack in that round takes extra weapon-type damage equal to your Rogue level."
+          },
+          {
+            "name": "Assassin’s Tools",
+            "description": "Gain a Disguise Kit and Poisoner’s Kit and proficiency with both."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [],
+        "9": [
+          {
+            "name": "Infiltration Expertise",
+            "description": "After studying someone for at least 1 hour, flawlessly mimic their speech or handwriting. Using Steady Aim no longer reduces your Speed to 0."
+          }
+        ],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [
+          {
+            "name": "Envenom Weapons",
+            "description": "When using the Poison option of Cunning Strike, the target also takes 2d6 Poison damage whenever it fails the save. This damage ignores Resistance to Poison damage."
+          }
+        ],
+        "14": [],
+        "15": [],
+        "16": [],
+        "17": [
+          {
+            "name": "Death Strike",
+            "description": "When Sneak Attack damages a creature during the first round of combat, it makes a Constitution save against 8 + Dexterity modifier + Proficiency Bonus. On failure, double the attack’s total damage against that creature."
+          }
+        ],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Soulknife": {
+        "3": [
+          {
+            "name": "Psionic Power",
+            "description": "Gain four d6 Psionic Energy Dice. Psi-Bolstered Knack can add a die after a failed proficient skill or tool check, expending it only if the check succeeds. Psychic Whispers rolls and expends a die to link up to Proficiency Bonus creatures telepathically for that many hours."
+          },
+          {
+            "name": "Psychic Blades",
+            "description": "When taking the Attack action or making an Opportunity Attack, manifest a Finesse, Thrown (60/120), Vex Psychic Blade dealing 1d6 Psychic damage. After attacking with it, make a second blade attack as a Bonus Action for 1d4 damage; these attacks do not expend Psionic Energy Dice."
+          },
+          {
+            "name": "Psionic Energy Dice Progression",
+            "description": "Your Soulknife Psionic Energy Dice pool is now 4d6. Regain one expended die on a Short Rest and all expended dice on a Long Rest."
+          }
+        ],
+        "4": [],
+        "5": [
+          {
+            "name": "Psionic Energy Dice Progression",
+            "description": "Your Soulknife Psionic Energy Dice pool is now 6d8. Regain one expended die on a Short Rest and all expended dice on a Long Rest."
+          }
+        ],
+        "6": [],
+        "7": [],
+        "8": [],
+        "9": [
+          {
+            "name": "Soul Blades",
+            "description": "After missing with a Psychic Blade, expend a Psionic Energy Die and add it to the attack roll, expending the die only if the attack then hits. As a Bonus Action, manifest and throw a blade, expend a die, and teleport up to ten times its roll in feet to the blade’s space."
+          },
+          {
+            "name": "Psionic Energy Dice Progression",
+            "description": "Your Soulknife Psionic Energy Dice pool is now 8d8. Regain one expended die on a Short Rest and all expended dice on a Long Rest."
+          }
+        ],
+        "10": [],
+        "11": [
+          {
+            "name": "Psionic Energy Dice Progression",
+            "description": "Your Soulknife Psionic Energy Dice pool is now 8d10. Regain one expended die on a Short Rest and all expended dice on a Long Rest."
+          }
+        ],
+        "12": [],
+        "13": [
+          {
+            "name": "Psychic Veil",
+            "description": "As a Magic action, become Invisible for 1 hour or until you deal damage or force a saving throw. Recharge on a Long Rest, or expend one Psionic Energy Die to use it again."
+          },
+          {
+            "name": "Psionic Energy Dice Progression",
+            "description": "Your Soulknife Psionic Energy Dice pool is now 10d10. Regain one expended die on a Short Rest and all expended dice on a Long Rest."
+          }
+        ],
+        "14": [],
+        "15": [],
+        "16": [],
+        "17": [
+          {
+            "name": "Rend Mind",
+            "description": "After Psychic Blades deals Sneak Attack damage, force a Wisdom save or Stun the target for 1 minute; it repeats the save at each turn end. Recharge on a Long Rest, or expend three Psionic Energy Dice to use it again."
+          },
+          {
+            "name": "Psionic Energy Dice Progression",
+            "description": "Your Soulknife Psionic Energy Dice pool is now 12d12. Regain one expended die on a Short Rest and all expended dice on a Long Rest."
+          }
+        ],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Thief": {
+        "3": [
+          {
+            "name": "Fast Hands",
+            "description": "As a Bonus Action, make a Dexterity (Sleight of Hand) check or take the Utilize action. You can also use a Bonus Action to activate a magic item that normally requires the Magic action."
+          },
+          {
+            "name": "Second-Story Work",
+            "description": "Gain a Climb Speed equal to Speed and use Dexterity instead of Strength to determine jump distance."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [],
+        "9": [
+          {
+            "name": "Supreme Sneak",
+            "description": "Gain the Stealth Attack Cunning Strike option (cost 1d6): if hidden by the Hide action, the attack does not end that Invisible condition provided you finish the turn behind Three-Quarters or Total Cover."
+          }
+        ],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [
+          {
+            "name": "Use Magic Device",
+            "description": "Attune to up to four magic items at once; when using an item charge, roll 1d6 and preserve the charge on a 6; and use any spell scroll, using Intelligence as your spellcasting ability for it."
+          }
+        ],
+        "14": [],
+        "15": [],
+        "16": [],
+        "17": [
+          {
+            "name": "Thief’s Reflexes",
+            "description": "Take a second turn during the first round of combat at your Initiative count minus 10. This feature cannot be used while Incapacitated."
+          }
+        ],
+        "18": [],
+        "19": [],
+        "20": []
+      }
+    },
+    "Sorcerer": {
+      "Aberrant Sorcery": {
+        "3": [
+          {
+            "name": "Psionic Spells",
+            "description": "Always prepare Arms of Hadar, Calm Emotions, Detect Thoughts, Dissonant Whispers, and Mind Sliver. At Sorcerer levels 5, 7, and 9, add Hunger of Hadar and Sending; Evard’s Black Tentacles and Summon Aberration; then Rary’s Telepathic Bond and Telekinesis."
+          },
+          {
+            "name": "Telepathic Speech",
+            "description": "As a Bonus Action, form a telepathic bond for a number of minutes equal to your Sorcerer level with one creature within 30 feet. You can communicate while within a number of miles equal to your Charisma modifier, provided you share a language."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Psionic Sorcery",
+            "description": "When casting an always-prepared Psionic Spell of level 1+, spend Sorcery Points equal to its level instead of a spell slot. That casting needs no Verbal or Somatic components and no Material components unless consumed or assigned a cost."
+          },
+          {
+            "name": "Psychic Defenses",
+            "description": "Gain Resistance to Psychic damage and Advantage on saving throws against Charmed and Frightened."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Revelation in Flesh",
+            "description": "As a Bonus Action, spend 1 or more Sorcery Points for 10 minutes, choosing one benefit per point: see Invisible creatures within 60 feet; gain a Fly Speed equal to Speed and hover; gain a Swim Speed twice Speed and breathe underwater; or squeeze through spaces as narrow as 1 inch and escape nonmagical restraints."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [
+          {
+            "name": "Warping Implosion",
+            "description": "As a Magic action, teleport up to 120 feet. Creatures in a 30-foot Emanation from the space you left make a Strength save, taking 3d10 Force damage and being pulled to that space on failure, or half damage without being pulled on success. Recharge on a Long Rest or for 5 Sorcery Points."
+          }
+        ],
+        "19": [],
+        "20": []
+      },
+      "Clockwork Sorcery": {
+        "3": [
+          {
+            "name": "Clockwork Spells",
+            "description": "Always prepare Aid, Alarm, Lesser Restoration and Protection from Evil and Good. At Sorcerer levels 5, 7 and 9, add Dispel Magic and Protection from Energy; Freedom of Movement and Summon Construct; then Greater Restoration and Wall of Force. Choose a visible manifestation of order for your spellcasting."
+          },
+          {
+            "name": "Restore Balance",
+            "description": "When a creature you can see within 60 feet is about to roll with Advantage or Disadvantage, use a Reaction to cancel both for that roll. Uses equal your Charisma modifier per Long Rest."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Bastion of Law",
+            "description": "As a Magic action, spend 1–5 Sorcery Points to place that many d8 wards on yourself or a creature within 30 feet. When the target takes damage, it may expend and roll any number of the dice to reduce that damage by their total."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Trance of Order",
+            "description": "As a Bonus Action for 1 minute, attack rolls against you cannot have Advantage, and any d20 roll of 9 or lower on your attack roll, ability check, or saving throw counts as 10. Recharge on a Long Rest or for 5 Sorcery Points."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [
+          {
+            "name": "Clockwork Cavalcade",
+            "description": "As a Magic action, summon spirits in a 30-foot Cube originating from you. Distribute up to 100 restored Hit Points among creatures there, repair damaged objects, and end every level 6-or-lower spell of your choice on creatures and objects there. Recharge on a Long Rest or for 7 Sorcery Points."
+          }
+        ],
+        "19": [],
+        "20": []
+      },
+      "Draconic Sorcery": {
+        "3": [
+          {
+            "name": "Draconic Spells",
+            "description": "Always prepare Alter Self, Chromatic Orb, Command, and Dragon’s Breath. At Sorcerer levels 5, 7, and 9, add Fear and Fly; Arcane Eye and Charm Monster; then Legend Lore and Summon Dragon."
+          },
+          {
+            "name": "Draconic Resilience",
+            "description": "Increase Hit Point maximum by 3 and by 1 with every later Sorcerer level. While unarmored, base AC equals 10 + Dexterity modifier + Charisma modifier."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Elemental Affinity",
+            "description": "Choose Acid, Cold, Fire, Lightning, or Poison. Gain Resistance to it, and when a spell deals that damage type, add Charisma modifier to one damage roll."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Dragon Wings",
+            "description": "As a Bonus Action, manifest wings for 1 hour and gain a 60-foot Fly Speed. Recharge on a Long Rest or for 3 Sorcery Points."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [
+          {
+            "name": "Dragon Companion",
+            "description": "Cast Summon Dragon without a Material component and once per Long Rest without a spell slot. When casting it, remove Concentration by shortening that casting’s duration to 1 minute."
+          }
+        ],
+        "19": [],
+        "20": []
+      },
+      "Wild Magic Sorcery": {
+        "3": [
+          {
+            "name": "Wild Magic Surge",
+            "description": "Once per turn, immediately after casting a Sorcerer spell with a spell slot, you may roll a d20. On a 20, roll on the Wild Magic Surge table. A spell produced by a surge cannot be modified by Metamagic."
+          },
+          {
+            "name": "Tides of Chaos",
+            "description": "Before rolling, gain Advantage on one D20 Test. Regain the use after a Long Rest or after casting a Sorcerer spell with a spell slot; casting a slotted Sorcerer spell before resting automatically triggers a Wild Magic Surge."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Bend Luck",
+            "description": "Immediately after another creature you can see rolls a d20 for a D20 Test, use a Reaction and spend 1 Sorcery Point to add or subtract 1d4 from that roll."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Controlled Chaos",
+            "description": "Whenever you roll on the Wild Magic Surge table, roll twice and choose which result occurs."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [
+          {
+            "name": "Tamed Surge",
+            "description": "Once per Long Rest, immediately after casting a slotted Sorcerer spell, choose a Wild Magic Surge effect instead of rolling. You cannot choose the final row, and must still make any rolls required by the chosen effect."
+          }
+        ],
+        "19": [],
+        "20": []
+      }
+    },
+    "Warlock": {
+      "Archfey Patron": {
+        "3": [
+          {
+            "name": "Archfey Spells",
+            "description": "Always prepare Calm Emotions, Faerie Fire, Misty Step, Phantasmal Force and Sleep. At Warlock levels 5, 7 and 9, add Blink and Plant Growth; Dominate Beast and Greater Invisibility; then Dominate Person and Seeming."
+          },
+          {
+            "name": "Steps of the Fey",
+            "description": "Misty Step is always prepared and can be cast without a spell slot a number of times equal to Charisma modifier per Long Rest. Each casting can grant Refreshing Step Temporary Hit Points or use Taunting Step to hinder enemies near the space you left."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Misty Escape",
+            "description": "You can cast Misty Step as a Reaction when you take damage. Steps of the Fey also gains Disappearing Step, granting temporary Invisibility, and Dreadful Step, dealing 2d10 Psychic damage on a failed Wisdom save to creatures within 5 feet of the space left or entered. This uses the normal Misty Step casting cost or a Steps of the Fey free casting."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Beguiling Defenses",
+            "description": "You are immune to Charmed. When a creature you can see hits you with an attack, use a Reaction to halve the damage and force a Wisdom save; on failure it takes Psychic damage equal to the damage you took. Use once per Long Rest, or expend a Pact Magic slot to restore the use."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Bewitching Magic",
+            "description": "Immediately after casting an Enchantment or Illusion spell using an action and a spell slot, cast Misty Step as part of that same action without expending a spell slot."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Celestial Patron": {
+        "3": [
+          {
+            "name": "Celestial Spells",
+            "description": "Always prepare Aid, Cure Wounds, Guiding Bolt, Lesser Restoration, Light and Sacred Flame. At Warlock levels 5, 7 and 9, add Daylight and Revivify; Guardian of Faith and Wall of Fire; then Greater Restoration and Summon Celestial."
+          },
+          {
+            "name": "Healing Light",
+            "description": "Gain a pool of d6s equal to 1 plus Warlock level. As a Bonus Action, heal a creature within 60 feet by spending dice up to your Charisma modifier; the pool refreshes on a Long Rest."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Radiant Soul",
+            "description": "Gain Resistance to Radiant damage. When a spell deals Radiant or Fire damage, add your Charisma modifier to one damage roll against one target."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Celestial Resilience",
+            "description": "After a Short or Long Rest, gain Temporary Hit Points equal to Warlock level plus Charisma modifier. Up to five creatures you can see gain Temporary Hit Points equal to half Warlock level plus Charisma modifier."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Searing Vengeance",
+            "description": "When you or an ally within 60 feet is about to make a Death Saving Throw, restore half that creature’s maximum Hit Points and let it end Prone. Chosen creatures within 30 feet of it take 2d8 + Charisma modifier Radiant damage and are Blinded until the current turn ends. Use once per Long Rest."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Fiend Patron": {
+        "3": [
+          {
+            "name": "Fiend Spells",
+            "description": "Always prepare Burning Hands, Command, Scorching Ray, and Suggestion. At Warlock levels 5, 7, and 9, add Fireball and Stinking Cloud; Fire Shield and Wall of Fire; then Geas and Insect Plague."
+          },
+          {
+            "name": "Dark One’s Blessing",
+            "description": "When you or someone else reduces an enemy within 10 feet of you to 0 Hit Points, gain Temporary Hit Points equal to Charisma modifier plus Warlock level."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Dark One’s Own Luck",
+            "description": "After making an ability check or saving throw but before its effects occur, add 1d10. Uses equal Charisma modifier per Long Rest, no more than once per roll."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Fiendish Resilience",
+            "description": "After each Short or Long Rest, choose a damage type other than Force and gain Resistance to it until choosing again."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Hurl Through Hell",
+            "description": "Once per turn after hitting, force a Charisma save. On failure the target disappears, is Incapacitated until your next turn ends, and takes 8d10 Psychic damage if not a Fiend before returning. Recharge on a Long Rest or by expending a Pact Magic slot."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Great Old One Patron": {
+        "3": [
+          {
+            "name": "Great Old One Spells",
+            "description": "Always prepare Detect Thoughts, Dissonant Whispers, Phantasmal Force, and Tasha’s Hideous Laughter. At Warlock levels 5, 7, and 9, add Clairvoyance and Hunger of Hadar; Confusion and Summon Aberration; then Modify Memory and Telekinesis."
+          },
+          {
+            "name": "Awakened Mind",
+            "description": "As a Bonus Action, connect telepathically to a creature you can see within 30 feet. The bond lasts for your Warlock level in minutes and works over a distance in miles equal to your Charisma modifier (minimum 1). Each participant must use a language the other knows. Forming another bond ends this one."
+          },
+          {
+            "name": "Psychic Spells",
+            "description": "When a Warlock spell deals damage, change it to Psychic. Enchantment and Illusion Warlock spells can be cast without Verbal or Somatic components."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Clairvoyant Combatant",
+            "description": "When forming an Awakened Mind bond, force the creature to make a Wisdom save. On failure, you have Advantage on attacks against it and it has Disadvantage on attacks against you for the bond’s duration. Use once per Short or Long Rest, or expend a Pact Magic slot to restore the use."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Eldritch Hex",
+            "description": "Hex is always prepared. A creature affected by your Hex also has Disadvantage on saving throws using the ability chosen for the spell."
+          },
+          {
+            "name": "Thought Shield",
+            "description": "Your thoughts cannot be read without permission, and you have Resistance to Psychic damage. When a creature deals Psychic damage to you, it takes the same amount."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Create Thrall",
+            "description": "When casting Summon Aberration, you may remove Concentration by reducing its duration to 1 minute. The summoned creature gains Temporary Hit Points equal to Warlock level + Charisma modifier. Once per turn, its first hit against your Hex target deals extra Psychic damage equal to Hex’s bonus damage. This feature does not grant a free casting."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      }
+    },
+    "Wizard": {
+      "Abjurer": {
+        "3": [
+          {
+            "name": "Abjuration Savant",
+            "description": "Add two level 1 or 2 Abjuration Wizard spells to your spellbook for free. Whenever you gain access to a new spell-slot level, add one Abjuration Wizard spell of an eligible level for free."
+          },
+          {
+            "name": "Arcane Ward",
+            "description": "When casting a slotted Abjuration spell, create a ward with maximum Hit Points equal to twice Wizard level plus Intelligence modifier. It takes damage before you; later slotted Abjuration spells restore twice the slot level, and a Bonus Action can expend a slot to restore twice its level."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Projected Ward",
+            "description": "When a creature within 30 feet takes damage, use a Reaction to have your Arcane Ward take it instead; damage beyond the ward’s remaining Hit Points carries over."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Spell Breaker",
+            "description": "Counterspell and Dispel Magic are always prepared. Cast Dispel Magic as a Bonus Action, add Proficiency Bonus to checks made for either spell, and regain the expended slot when either spell fails to expend it."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Spell Resistance",
+            "description": "Gain Advantage on saving throws against spells and Resistance to damage dealt by spells."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Diviner": {
+        "3": [
+          {
+            "name": "Divination Savant",
+            "description": "Add two level 1 or 2 Divination Wizard spells to your spellbook for free. Whenever you gain access to a new spell-slot level, add one Divination Wizard spell of an eligible level for free."
+          },
+          {
+            "name": "Portent",
+            "description": "After each Long Rest, roll two d20s and record them. Before you or a visible creature makes a D20 Test, replace the roll with one recorded result; each result can be used once."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Expert Divination",
+            "description": "When casting a level 2+ Divination spell with a spell slot, regain one expended slot of a lower level, no higher than level 5."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "The Third Eye",
+            "description": "As a Bonus Action, choose 120-foot Darkvision, the ability to read any language, or slot-free See Invisibility. The chosen benefit lasts until you start a Short or Long Rest. Use once per Short or Long Rest."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Greater Portent",
+            "description": "Roll three Portent dice after each Long Rest instead of two."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Evoker": {
+        "3": [
+          {
+            "name": "Evocation Savant",
+            "description": "Add two level 1 or 2 Evocation Wizard spells to your spellbook for free. Whenever you gain access to a new spell-slot level, add one Evocation Wizard spell of an eligible level for free."
+          },
+          {
+            "name": "Potent Cantrip",
+            "description": "When a damaging cantrip misses its attack roll or its target succeeds on its save, the target takes half the cantrip’s damage but no additional effect."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Sculpt Spells",
+            "description": "When an Evocation spell affects visible creatures, choose up to one plus the spell’s level. They automatically succeed on saves and take no damage if success normally deals half."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Empowered Evocation",
+            "description": "Add Intelligence modifier to one damage roll whenever you cast a Wizard Evocation spell."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Overchannel",
+            "description": "When casting a damaging Wizard spell with a level 1–5 slot, maximize its damage that turn. The first use per Long Rest is safe; later uses deal 2d12 Necrotic damage per slot level, increasing by 1d12 per repeated use and ignoring Resistance and Immunity."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      },
+      "Illusionist": {
+        "3": [
+          {
+            "name": "Illusion Savant",
+            "description": "Add two level 1 or 2 Illusion Wizard spells to your spellbook for free. Whenever you gain access to a new spell-slot level, add one Illusion Wizard spell of an eligible level for free."
+          },
+          {
+            "name": "Improved Illusions",
+            "description": "Cast Illusion spells without Verbal components; increase their range by 60 feet if their normal range is at least 10 feet. Learn Minor Illusion, or another Wizard cantrip if you already know it. Minor Illusion can create sound and an image together and can be cast as a Bonus Action."
+          }
+        ],
+        "4": [],
+        "5": [],
+        "6": [
+          {
+            "name": "Phantasmal Creatures",
+            "description": "Always prepare Summon Beast and Summon Fey. You may change either spell’s school to Illusion. Cast each Illusion version once per Long Rest without a spell slot, but halve the summoned creature’s Hit Points for that free casting. Material component requirements still apply."
+          }
+        ],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [
+          {
+            "name": "Illusory Self",
+            "description": "When an attack roll hits you, use a Reaction to interpose an illusion and turn it into a miss. Recharge on a Short or Long Rest, or restore it by expending a level 2+ spell slot."
+          }
+        ],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [
+          {
+            "name": "Illusory Reality",
+            "description": "As a Bonus Action while casting an Illusion spell with a spell slot, or while it persists, make one inanimate nonmagical object in the illusion real for 1 minute. It cannot deal damage or directly impose conditions."
+          }
+        ],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": []
+      }
+    }
+  },
+  "thirdCaster": {
+    "3": {
+      "cantrips": 2,
+      "prepared": 3,
+      "slots": [
+        2
+      ]
+    },
+    "4": {
+      "cantrips": 2,
+      "prepared": 4,
+      "slots": [
+        3
+      ]
+    },
+    "5": {
+      "cantrips": 2,
+      "prepared": 4,
+      "slots": [
+        3
+      ]
+    },
+    "6": {
+      "cantrips": 2,
+      "prepared": 4,
+      "slots": [
+        3
+      ]
+    },
+    "7": {
+      "cantrips": 2,
+      "prepared": 5,
+      "slots": [
+        4,
+        2
+      ]
+    },
+    "8": {
+      "cantrips": 2,
+      "prepared": 6,
+      "slots": [
+        4,
+        2
+      ]
+    },
+    "9": {
+      "cantrips": 2,
+      "prepared": 6,
+      "slots": [
+        4,
+        2
+      ]
+    },
+    "10": {
+      "cantrips": 3,
+      "prepared": 7,
+      "slots": [
+        4,
+        3
+      ]
+    },
+    "11": {
+      "cantrips": 3,
+      "prepared": 8,
+      "slots": [
+        4,
+        3
+      ]
+    },
+    "12": {
+      "cantrips": 3,
+      "prepared": 8,
+      "slots": [
+        4,
+        3
+      ]
+    },
+    "13": {
+      "cantrips": 3,
+      "prepared": 9,
+      "slots": [
+        4,
+        3,
+        2
+      ]
+    },
+    "14": {
+      "cantrips": 3,
+      "prepared": 10,
+      "slots": [
+        4,
+        3,
+        2
+      ]
+    },
+    "15": {
+      "cantrips": 3,
+      "prepared": 10,
+      "slots": [
+        4,
+        3,
+        2
+      ]
+    },
+    "16": {
+      "cantrips": 3,
+      "prepared": 11,
+      "slots": [
+        4,
+        3,
+        3
+      ]
+    },
+    "17": {
+      "cantrips": 3,
+      "prepared": 11,
+      "slots": [
+        4,
+        3,
+        3
+      ]
+    },
+    "18": {
+      "cantrips": 3,
+      "prepared": 11,
+      "slots": [
+        4,
+        3,
+        3
+      ]
+    },
+    "19": {
+      "cantrips": 3,
+      "prepared": 12,
+      "slots": [
+        4,
+        3,
+        3,
+        1
+      ]
+    },
+    "20": {
+      "cantrips": 3,
+      "prepared": 13,
+      "slots": [
+        4,
+        3,
+        3,
+        1
+      ]
+    }
+  }
+}

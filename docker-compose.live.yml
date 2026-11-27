@@ -11,6 +11,12 @@ services:
     volumes:
       - ./server/server.js:/app/server.js:ro
       - ./server/watch.js:/app/watch.js:ro
+      - ./server/persistence.js:/app/persistence.js:ro
+      - ./server/storage-manager.js:/app/storage-manager.js:ro
+      - ./server/feats.js:/app/feats.js:ro
+      - ./server/feat-catalog.js:/app/feat-catalog.js:ro
+      - ./server/assets:/app/assets:ro
+      - ./server/backup-cli.js:/app/backup-cli.js:ro
       - ./server/data:/app/data
     environment:
       JWT_SECRET: ${JWT_SECRET:-change-me}
@@ -20,6 +26,8 @@ services:
       R2_ACCESS_KEY_ID: ${R2_ACCESS_KEY_ID:-}
       R2_SECRET_ACCESS_KEY: ${R2_SECRET_ACCESS_KEY:-}
       R2_PUBLIC_URL: ${R2_PUBLIC_URL:-}
+      R2_BACKUP_ENCRYPTION_KEY: ${R2_BACKUP_ENCRYPTION_KEY:-}
+      ALLOW_EMPTY_DB_INIT: ${ALLOW_EMPTY_DB_INIT:-false}
 
   frontend:
     build:

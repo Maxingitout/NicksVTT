@@ -11,8 +11,8 @@ interface Props {
 }
 
 /**
- * A simple registration form allowing users to create a new account.  Users
- * choose a username, password and role (DM or player).  Upon successful
+ * A simple registration form allowing players to create a new account. Users
+ * choose a username and password. Upon successful
  * registration the parent component is informed via `onRegistered` so it
  * can decide what to do next (such as navigating back to the login page).
  */
@@ -20,7 +20,6 @@ const RegisterPage: React.FC<Props> = ({ onRegistered, onLoginNavigate }) => {
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [confirm, setConfirm] = useState('');
-  const [role, setRole] = useState<'player' | 'dm'>('player');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
 
@@ -38,7 +37,7 @@ const RegisterPage: React.FC<Props> = ({ onRegistered, onLoginNavigate }) => {
         headers: {
           'Content-Type': 'application/json'
         },
-        body: JSON.stringify({ username, password, role })
+        body: JSON.stringify({ username, password })
       });
       if (!res.ok) {
         const data = await res.json().catch(() => null);
@@ -129,24 +128,6 @@ const RegisterPage: React.FC<Props> = ({ onRegistered, onLoginNavigate }) => {
               color: '#fff'
             }}
           />
-        </div>
-        <div style={{ marginBottom: '1rem' }}>
-          <label style={{ display: 'block', marginBottom: '0.25rem' }}>Role</label>
-          <select
-            value={role}
-            onChange={e => setRole(e.target.value as 'player' | 'dm')}
-            style={{
-              width: '100%',
-              padding: '0.5rem',
-              borderRadius: '0.25rem',
-              border: '1px solid #444',
-              background: '#3a3a3a',
-              color: '#fff'
-            }}
-          >
-            <option value="player">Player</option>
-            <option value="dm">DM</option>
-          </select>
         </div>
         <button
           type="submit"

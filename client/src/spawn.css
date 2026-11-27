@@ -1,0 +1,2 @@
+.spawn-marker{position:absolute;z-index:12;width:28px;height:28px;padding:0!important;transform:translate(-50%,-50%);border-radius:50%!important;background:#287a48!important;border:3px solid #a8ffbf!important;color:#fff;font-weight:800;box-shadow:0 0 13px #48d878}
+.spawn-marker.occupied{background:#79561e!important;border-color:#ffd56a!important;cursor:not-allowed;opacity:.8}
